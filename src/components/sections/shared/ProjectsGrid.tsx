@@ -99,7 +99,7 @@ export function ProjectsGrid({
                         {locale === 'ar' ? cat?.title.ar : cat?.title.en}
                       </span>
                       {project.clientLogo && (
-                        <span className="absolute bottom-3 end-3 flex h-9 min-w-[3.5rem] items-center justify-center rounded-[3px] bg-white/95 px-2.5 shadow-sm">
+                        <span className="absolute bottom-3 left-3 flex h-9 min-w-[3.5rem] items-center justify-center rounded-[3px] bg-white/95 px-2.5 shadow-sm">
                           <Image
                             src={project.clientLogo}
                             alt=""
