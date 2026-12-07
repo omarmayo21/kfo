@@ -149,6 +149,12 @@ export const project = defineType({
       type: 'array',
       of: [{ type: 'image', options: { hotspot: true } }]
     }),
+    defineField({
+      name: 'clientLogo',
+      title: 'Client logo',
+      type: 'image',
+      description: 'Logo of the institution this project belongs to. Shown on the project card.'
+    }),
     defineField({ name: 'featured', title: 'Featured on home', type: 'boolean' }),
     order
   ],

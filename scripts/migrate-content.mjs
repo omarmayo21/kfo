@@ -92,7 +92,8 @@ d.projects.forEach((p, i) =>
     _id: `project-${p.slug}`.slice(0, 120), _type: 'project', slug: slugOf(p.slug), title: p.title,
     category: { _type: 'reference', _ref: `category-${p.category}` },
     location: p.location, year: p.year, client: p.client, area: p.area, services: p.services, status: p.status,
-    excerpt: p.excerpt, body: p.body, images: refs(p.images), featured: !!p.featured, order: i
+    excerpt: p.excerpt, body: p.body, images: refs(p.images),
+    clientLogo: p.clientLogo ? ref(p.clientLogo) : undefined, featured: !!p.featured, order: i
   })
 );
 const withId = (type, list) => list.forEach((s, i) => add({ _id: `${type}-${s.id}`, _type: type, itemId: s.id, number: s.number, title: s.title, description: s.description, order: i }));

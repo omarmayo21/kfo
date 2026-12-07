@@ -98,6 +98,17 @@ export function ProjectsGrid({
                       <span className="absolute top-4 start-4 bg-white/95 px-3 py-1.5 text-[10px] font-medium uppercase tracking-label text-ink">
                         {locale === 'ar' ? cat?.title.ar : cat?.title.en}
                       </span>
+                      {project.clientLogo && (
+                        <span className="absolute bottom-3 end-3 flex h-9 min-w-[3.5rem] items-center justify-center rounded-[3px] bg-white/95 px-2.5 shadow-sm">
+                          <Image
+                            src={project.clientLogo}
+                            alt=""
+                            width={120}
+                            height={40}
+                            className="logo-blend h-auto max-h-6 w-auto max-w-[5rem] object-contain"
+                          />
+                        </span>
+                      )}
                     </div>
                     <div className="p-6">
                       <p className="flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-textc-muted">

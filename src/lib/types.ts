@@ -4,6 +4,8 @@ export interface Category { slug: string; title: L; caption: L; image: string; e
 export interface Project {
   slug: string; title: L; category: string; location: L; year: L; client: L; area: L; services: L;
   status: L; excerpt: L; body: { en: string[]; ar: string[] }; images: string[]; featured: boolean;
+  /** Logo of the institution the project belongs to, where the old site publishes one. */
+  clientLogo?: string;
 }
 export interface Client { id: string; src: string; name: string }
 export interface TeamMember {

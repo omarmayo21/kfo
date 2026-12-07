@@ -25,7 +25,7 @@ const QUERY = `{
   "categories": *[_type == "category"] | order(order asc){ "slug": slug.current, title, caption, "image": ${img('image')}, emphasis },
   "projects": *[_type == "project"] | order(order asc){
     "slug": slug.current, title, "category": category->slug.current, location, year, client, area, services, status,
-    excerpt, body, "images": images[].asset->url, featured
+    excerpt, body, "images": images[].asset->url, "clientLogo": clientLogo.asset->url, featured
   },
   "clients": *[_type == "client"] | order(order asc){ "id": _id, name, "src": ${img('logo')} },
   "team": *[_type == "teamMember"] | order(order asc){ name, role, experience, certificate, projects, bio, previous, email },
@@ -101,7 +101,8 @@ export const getContent = cache(async (): Promise<Content> => {
     projects: dedupeOrder(r.projects).map((p: any): Project => ({
       slug: p.slug, category: p.category, featured: !!p.featured, images: p.images ?? [],
       title: L(p.title), location: L(p.location), year: L(p.year), client: L(p.client), area: L(p.area),
-      services: L(p.services), status: L(p.status), excerpt: L(p.excerpt), body: B(p.body)
+      services: L(p.services), status: L(p.status), excerpt: L(p.excerpt), body: B(p.body),
+      clientLogo: p.clientLogo ?? undefined
     })),
     clients,
     clientsRowA: clients.filter((_, i) => i % 2 === 0),
