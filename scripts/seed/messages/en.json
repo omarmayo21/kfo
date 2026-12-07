@@ -91,7 +91,7 @@
     "backToProjects": "Back to projects",
     "share": "Share",
     "related": "Related projects",
-    "noProjects": "TODO: projects in this category will be published soon."
+    "noProjects": "Projects in this category will be published soon."
   },
   "services": {
     "label": "LET US HELP DESIGNING YOUR DREAM",
@@ -120,7 +120,7 @@
     "title": "Our Clients, Our Partners",
     "text": "Government bodies, hospital owners, developers, investors and contractors trust KFO to deliver.",
     "button": "Our Clients",
-    "logoAlt": "TODO: Client logo {n}",
+    "logoAlt": "Client logo {n}",
     "gridHeading": "Clients & Partners"
   },
   "footer": {
@@ -195,12 +195,12 @@
     "projects": {
       "label": "OUR PROJECTS",
       "heading": "Projects",
-      "text": "Browse KFO projects across all categories — TODO: add the full verified portfolio."
+      "text": "Browse KFO projects across all categories."
     },
     "clients": {
       "label": "OUR CLIENTS",
       "heading": "Our Clients, Our Partners",
-      "text": "We are proud to work with leading government bodies, hospital owners, developers, investors and contractors across Saudi Arabia. TODO: add the verified list of client names."
+      "text": "We are proud to work with leading government bodies, hospital owners, developers, investors and contractors across Saudi Arabia."
     },
     "knowledge": {
       "label": "KNOWLEDGE CENTER",
@@ -218,7 +218,7 @@
     "events": {
       "label": "EVENTS",
       "heading": "Events & news",
-      "text": "Where to find our team — conferences, forums and industry events. TODO: publish the real events calendar.",
+      "text": "Where to find our team — conferences, forums and industry events.",
       "readMore": "Read more",
       "backToEvents": "Back to events",
       "nextEvent": "Next event",
