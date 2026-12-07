@@ -64,12 +64,23 @@ export function FeaturedProjects({ projects }: { projects: Project[] }) {
                       alt={project.title.en}
                       fill
                       sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                      className="object-cover transition-transform duration-[900ms] ease-out-expo group-hover:scale-[1.05]"
+                      className="object-cover object-right-bottom transition-transform duration-[900ms] ease-out-expo group-hover:scale-[1.05]"
                     />
                     <div className="absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/35" aria-hidden />
                     <span className="absolute top-4 start-4 bg-white/95 px-3 py-1.5 text-[10px] font-medium uppercase tracking-label text-ink">
                       {locale === 'ar' ? cat?.title.ar : cat?.title.en}
                     </span>
+                    {project.clientLogo && (
+                      <span className="absolute bottom-3 end-3 flex h-9 min-w-[3.5rem] items-center justify-center rounded-[3px] bg-white/95 px-2.5 shadow-sm">
+                        <Image
+                          src={project.clientLogo}
+                          alt=""
+                          width={120}
+                          height={40}
+                          className="logo-blend h-auto max-h-6 w-auto max-w-[5rem] object-contain"
+                        />
+                      </span>
+                    )}
                   </div>
 
                   <div className="p-7">
