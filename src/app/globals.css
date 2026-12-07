@@ -277,11 +277,11 @@ html[lang='ar'] {
 
   @media (hover: hover) and (pointer: fine) {
     .client-tile:hover {
-      @apply -translate-y-1 border-steel/45 shadow-lift;
+      @apply -translate-y-1.5 border-steel/55 shadow-lift;
     }
 
     .client-tile:hover .client-logo {
-      transform: scale(1.05);
+      transform: scale(1.06);
     }
 
     .client-tile:hover .client-rule {

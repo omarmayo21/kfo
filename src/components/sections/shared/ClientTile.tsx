@@ -36,7 +36,7 @@ export function ClientTile({
         className="client-logo logo-blend"
       />
       <span
-        className="client-rule pointer-events-none absolute inset-x-5 bottom-0 h-px origin-center scale-x-0 bg-gold/80"
+        className="client-rule pointer-events-none absolute inset-x-5 bottom-0 h-px origin-center scale-x-0 bg-gold"
         aria-hidden
       />
     </div>
