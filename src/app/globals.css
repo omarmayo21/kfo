@@ -277,7 +277,8 @@ html[lang='ar'] {
 
   @media (hover: hover) and (pointer: fine) {
     .client-tile:hover {
-      @apply -translate-y-1.5 border-steel/55 shadow-lift;
+      @apply border-steel/55 shadow-lift;
+      transform: translateY(-6px) scale(1.02);
     }
 
     .client-tile:hover .client-logo {
