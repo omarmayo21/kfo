@@ -1,12 +1,12 @@
 'use client';
 
-import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { Reveal } from '@/components/ui/Reveal';
 import { SectionLabel } from '@/components/ui/SectionLabel';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ArrowLink } from '@/components/ui/ArrowLink';
 import { useContent } from '@/components/ContentProvider';
+import { ClientTile } from '@/components/sections/shared/ClientTile';
 
 /**
  * Clients marquee — 2 rows scrolling in opposite directions, pausing on hover.
@@ -27,23 +27,13 @@ export function ClientsMarquee() {
       >
         {/* Duplicate the set for a seamless loop */}
         {[...items, ...items].map((client, i) => (
-          <div
+          <ClientTile
             key={`${client.id}-${i}`}
-            className="client-tile group relative flex h-28 w-48 shrink-0 items-center justify-center overflow-hidden rounded-[3px] border border-ink/8 bg-white px-4 py-3 shadow-card sm:h-32 sm:w-60 sm:px-5 sm:py-3.5 lg:h-36 lg:w-72 lg:px-6 lg:py-4"
-          >
-            <Image
-              src={client.src}
-              alt={client.name}
-              width={220}
-              height={96}
-              sizes="(min-width: 1024px) 288px, (min-width: 640px) 240px, 192px"
-              className="client-logo logo-blend h-auto max-h-[80px] w-auto max-w-full object-contain sm:max-h-[96px] lg:max-h-[112px]"
-            />
-            <span
-              className="client-rule pointer-events-none absolute inset-x-6 bottom-0 h-px origin-center scale-x-0 bg-gold/80"
-              aria-hidden
-            />
-          </div>
+            src={client.src}
+            alt={client.name}
+            variant="marquee"
+            sizes="(min-width: 1024px) 288px, (min-width: 640px) 240px, 192px"
+          />
         ))}
       </div>
     </div>

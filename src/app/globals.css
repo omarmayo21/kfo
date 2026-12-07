@@ -218,21 +218,61 @@ html[lang='ar'] {
     animation-direction: normal;
   }
 
-  /* Client logo tiles — a calm lift on hover, only where a real pointer exists,
-     so nothing sticks or jumps on touch. Gold hairline matches the site's rules. */
+  /* Client logo tiles — shared by the home marquee and the clients page, so a
+     change to the surface, the logo size or the hover lands in both places.
+     The hover only fires where a real pointer exists, so nothing sticks or
+     jumps on touch. */
   .client-tile {
+    --logo-max: 5rem;
+    @apply relative flex items-center justify-center overflow-hidden border border-ink/10 bg-white shadow-card;
+    border-radius: 3px;
     transition:
       transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
       box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1),
       border-color 320ms cubic-bezier(0.16, 1, 0.3, 1);
   }
 
-  .client-logo {
+  .client-tile .client-logo {
+    @apply h-auto w-auto max-w-full object-contain;
+    max-height: var(--logo-max);
     transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
   }
 
-  .client-rule {
+  .client-tile .client-rule {
     transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Home marquee: fixed tile, roomy logo inside it */
+  .client-tile--marquee {
+    --logo-max: 5rem;
+    @apply h-28 w-48 shrink-0 px-4 py-3;
+  }
+
+  @media (min-width: 640px) {
+    .client-tile--marquee {
+      --logo-max: 6rem;
+      @apply h-32 w-60 px-5 py-3.5;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .client-tile--marquee {
+      --logo-max: 7rem;
+      @apply h-36 w-72 px-6 py-4;
+    }
+  }
+
+  /* Clients page grid: tile fills its cell, logo larger again */
+  .client-tile--grid {
+    --logo-max: 5.5rem;
+    @apply h-36 px-4 py-4;
+  }
+
+  @media (min-width: 1024px) {
+    .client-tile--grid {
+      --logo-max: 6.5rem;
+      @apply h-40 px-5;
+    }
   }
 
   @media (hover: hover) and (pointer: fine) {
