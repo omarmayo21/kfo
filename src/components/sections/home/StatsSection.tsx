@@ -6,6 +6,7 @@ import { SectionLabel } from '@/components/ui/SectionLabel';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { CountUp } from '@/components/ui/CountUp';
 import { QualificationsGallery } from './QualificationsGallery';
+import { SHOW_QUALIFICATIONS } from '@/data/site-flags';
 import { useContent } from '@/components/ContentProvider';
 
 /**
@@ -61,9 +62,11 @@ export function StatsSection() {
           ))}
         </dl>
 
-        <div className="mt-16 lg:mt-20">
-          <QualificationsGallery />
-        </div>
+        {SHOW_QUALIFICATIONS && (
+          <div className="mt-16 lg:mt-20">
+            <QualificationsGallery />
+          </div>
+        )}
       </div>
     </section>
   );

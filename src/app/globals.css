@@ -3,6 +3,20 @@
 @tailwind utilities;
 
 /* ------------------------------------------------------------------ */
+/* Marquee loop. Declared here rather than in tailwind.config because the     */
+/* client rows use this rule directly, and Tailwind only emits keyframes for  */
+/* animation utilities that are actually used in the markup.                  */
+/* ------------------------------------------------------------------ */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ------------------------------------------------------------------ */
 /* Fonts — Playfair Display (EN display) / Inter (EN body) /            */
 /* IBM Plex Sans Arabic (AR everything). Variables set by next/font.    */
 /* ------------------------------------------------------------------ */

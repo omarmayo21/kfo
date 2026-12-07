@@ -31,6 +31,13 @@ exact file the old site served, not a re-encode, a re-compression or a thumbnail
 These are the qualification certificate cards. The old site has no certificates section, so the
 previous seed's Unsplash placeholders are still in place and their titles still read `TODO`.
 
+**Status: hidden on purpose.** Omar chose to hide the certificates rather than delete them, so the
+eight entries and their images stay in `scripts/seed/data.json` and in Sanity, and the section no
+longer renders on the home page. The switch is `SHOW_QUALIFICATIONS` in `src/data/site-flags.ts`,
+set to `false`; change it to `true` to bring the strip back. Nothing else has to change. When real
+certificate scans arrive, replace the eight `image` URLs in the seed, re-run the seed, then flip the
+flag.
+
 | Record | Source |
 | --- | --- |
 | qualification:qualification-1 | https://images.unsplash.com/photo-1606857521015-7f9fcf423740?auto=format&fit=crop&w=1000&q=80 |
