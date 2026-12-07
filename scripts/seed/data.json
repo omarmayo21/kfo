@@ -1148,7 +1148,9 @@
           "الموقع: منطقة الجوف، المملكة العربية السعودية"
         ]
       },
-      "images": [],
+      "images": [
+        "https://kfoco.com/wp-content/uploads/2026/11/kfo-jouf-card.png"
+      ],
       "featured": false
     },
     {
@@ -1242,7 +1244,9 @@
           "الموقع: جدة، المملكة العربية السعودية"
         ]
       },
-      "images": [],
+      "images": [
+        "https://kfoco.com/wp-content/uploads/2026/11/kfo-akdital-card.png"
+      ],
       "featured": false
     },
     {
@@ -1292,7 +1296,9 @@
           "الموقع: مكة المكرمة، المملكة العربية السعودية"
         ]
       },
-      "images": [],
+      "images": [
+        "https://kfoco.com/wp-content/uploads/2026/11/kfo-akdital-card.png"
+      ],
       "featured": false
     },
     {
@@ -1342,7 +1348,9 @@
           "الموقع: الرياض، المملكة العربية السعودية"
         ]
       },
-      "images": [],
+      "images": [
+        "https://kfoco.com/wp-content/uploads/2026/11/kfo-akdital-card.png"
+      ],
       "featured": false
     },
     {
@@ -4394,7 +4402,7 @@
         "en": "Qassim Region",
         "ar": "منطقة القصيم"
       },
-      "image": "",
+      "image": "https://kfoco.com/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-01-at-08.26.30.jpeg",
       "gallery": []
     },
     {
@@ -4422,7 +4430,7 @@
         "en": "College of Engineering – Dar Al Oloom University",
         "ar": "كلية الهندسة – جامعة دار العلوم"
       },
-      "image": "",
+      "image": "https://kfoco.com/wp-content/uploads/2023/09/c499b-IMG_1503.jpg",
       "gallery": []
     },
     {
@@ -4452,7 +4460,7 @@
         "en": "Directorate of Health Affairs, Riyadh",
         "ar": "مديرية الشؤون الصحية بالرياض"
       },
-      "image": "",
+      "image": "https://kfoco.com/wp-content/uploads/2023/09/a8e20-.png",
       "gallery": []
     },
     {
@@ -4486,7 +4494,7 @@
         "en": "",
         "ar": ""
       },
-      "image": "",
+      "image": "https://kfoco.com/wp-content/uploads/2023/09/a2554-2019-03-05_14-56-22-1.jpg",
       "gallery": []
     },
     {
@@ -4567,7 +4575,7 @@
         "en": "Umm Al-Qura University",
         "ar": "جامعة أم القرى"
       },
-      "image": "",
+      "image": "https://kfoco.com/wp-content/uploads/2023/09/a2554-2019-03-05_14-56-22.jpg",
       "gallery": []
     }
   ],
