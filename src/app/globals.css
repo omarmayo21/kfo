@@ -217,6 +217,37 @@ html[lang='ar'] {
   html[dir='rtl'] .marquee-track.marquee-track-slow {
     animation-direction: normal;
   }
+
+  /* Client logo tiles — a calm lift on hover, only where a real pointer exists,
+     so nothing sticks or jumps on touch. Gold hairline matches the site's rules. */
+  .client-tile {
+    transition:
+      transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .client-logo {
+    transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .client-rule {
+    transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .client-tile:hover {
+      @apply -translate-y-1 border-steel/45 shadow-lift;
+    }
+
+    .client-tile:hover .client-logo {
+      transform: scale(1.05);
+    }
+
+    .client-tile:hover .client-rule {
+      transform: scaleX(1);
+    }
+  }
 }
 
 @layer utilities {

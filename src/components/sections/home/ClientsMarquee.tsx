@@ -29,7 +29,7 @@ export function ClientsMarquee() {
         {[...items, ...items].map((client, i) => (
           <div
             key={`${client.id}-${i}`}
-            className="group flex h-28 w-48 shrink-0 items-center justify-center rounded-[3px] border border-ink/8 bg-white px-4 py-3 shadow-card transition-all duration-500 hover:-translate-y-1 hover:border-steel/50 hover:shadow-lift sm:h-32 sm:w-60 sm:px-5 sm:py-3.5 lg:h-36 lg:w-72 lg:px-6 lg:py-4"
+            className="client-tile group relative flex h-28 w-48 shrink-0 items-center justify-center overflow-hidden rounded-[3px] border border-ink/8 bg-white px-4 py-3 shadow-card sm:h-32 sm:w-60 sm:px-5 sm:py-3.5 lg:h-36 lg:w-72 lg:px-6 lg:py-4"
           >
             <Image
               src={client.src}
@@ -37,7 +37,11 @@ export function ClientsMarquee() {
               width={220}
               height={96}
               sizes="(min-width: 1024px) 288px, (min-width: 640px) 240px, 192px"
-              className="logo-blend h-auto max-h-[80px] w-auto max-w-full object-contain transition-transform duration-500 ease-out-expo group-hover:scale-[1.07] sm:max-h-[96px] lg:max-h-[112px]"
+              className="client-logo logo-blend h-auto max-h-[80px] w-auto max-w-full object-contain sm:max-h-[96px] lg:max-h-[112px]"
+            />
+            <span
+              className="client-rule pointer-events-none absolute inset-x-6 bottom-0 h-px origin-center scale-x-0 bg-gold/80"
+              aria-hidden
             />
           </div>
         ))}
