@@ -289,6 +289,22 @@ html[lang='ar'] {
       transform: scaleX(1);
     }
   }
+
+  /* Touch: the same state while the tile is pressed, then it releases with the tap. */
+  @media (hover: none), (pointer: coarse) {
+    .client-tile:active {
+      @apply border-steel/55 shadow-lift;
+      transform: translateY(-6px) scale(1.02);
+    }
+
+    .client-tile:active .client-logo {
+      transform: scale(1.06);
+    }
+
+    .client-tile:active .client-rule {
+      transform: scaleX(1);
+    }
+  }
 }
 
 @layer utilities {
