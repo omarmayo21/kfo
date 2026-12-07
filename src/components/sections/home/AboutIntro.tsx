@@ -10,7 +10,7 @@ import { useContent } from '@/components/ContentProvider';
 
 /**
  * About intro — editorial two-column: text + large offset-framed image
- * with a floating "29+ Years" card.
+ * with a floating "22+ Years" card.
  */
 export function AboutIntro() {
   const { assets } = useContent();

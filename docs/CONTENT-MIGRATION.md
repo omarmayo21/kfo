@@ -44,8 +44,13 @@ rather than filled from another source.
 - Project titles, clients and areas were re-read from the site: the previous seed had shifted
   label/value pairs on some projects (for example `client` holding the next label's text).
 - `dallah-new-offices` is titled and sized as the site has it (500 m², not 400).
-- Category assignment follows the site's own sector pages; four projects whose on-page chip said
-  "Educational" but that the sector pages list under Residential/Industrial were moved there.
+- Category assignment follows the category printed on each project's own page on the old site. Four
+  projects (residential-building, -2, -3 and supervision-office-for-riyadh-distribution-center) carry an
+  "Educational" chip there even though the sector pages list them under Residential/Industrial; the
+  project page wins, so they stay under Education.
+- Years of experience is 22 everywhere (stats, hero badge, footer, meta and copy), matching the
+  site's own body text and numbers section and the 2004 founding year in its meta description. The
+  29+ on the site's hero badge and footer contradicted that and was dropped.
 
 ## Re-running
 

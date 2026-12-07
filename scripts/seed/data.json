@@ -3558,7 +3558,7 @@
         "en": "Residential Building",
         "ar": "بناء سكني (النرجس)"
       },
-      "category": "residential",
+      "category": "education",
       "location": {
         "en": "Riyadh - KSA",
         "ar": "الرياض"
@@ -3613,7 +3613,7 @@
         "en": "Residential Building",
         "ar": "بناء سكني (الروضة)"
       },
-      "category": "residential",
+      "category": "education",
       "location": {
         "en": "Riyadh - KSA",
         "ar": "الرياض"
@@ -3668,7 +3668,7 @@
         "en": "Residential Building",
         "ar": "بناء سكني (الأندلس)"
       },
-      "category": "residential",
+      "category": "education",
       "location": {
         "en": "Riyadh - KSA",
         "ar": "الرياض"
@@ -3723,7 +3723,7 @@
         "en": "Supervision Office For Riyadh Distribution Center",
         "ar": "مكتب الإشراف على مركز توزيع الرياض"
       },
-      "category": "industrial",
+      "category": "education",
       "location": {
         "en": "Riyadh - KSA",
         "ar": "الرياض"
@@ -4797,7 +4797,7 @@
     },
     {
       "id": "years",
-      "value": 29,
+      "value": 22,
       "suffix": {
         "en": "+",
         "ar": "+"
@@ -4857,12 +4857,12 @@
     {
       "year": "2025",
       "title": {
-        "en": "29+ years of experience",
-        "ar": "أكثر من 29 عاماً من الخبرة"
+        "en": "22+ years of experience",
+        "ar": "أكثر من 22 عاماً من الخبرة"
       },
       "text": {
-        "en": "More than 29 years of experience in engineering consultancy, with over 50 projects and 35+ satisfied clients.",
-        "ar": "أكثر من 29 عاماً من الخبرة في الاستشارات الهندسية، مع أكثر من 50 مشروعاً وأكثر من 35 عميلاً."
+        "en": "More than 22 years of experience in engineering consultancy, with over 50 projects and 35+ satisfied clients.",
+        "ar": "أكثر من 22 عاماً من الخبرة في الاستشارات الهندسية، مع أكثر من 50 مشروعاً وأكثر من 35 عميلاً."
       }
     }
   ],

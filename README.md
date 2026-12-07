@@ -34,7 +34,7 @@ Built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, **next
 ### 1. Project Name and Purpose
 - **Package Name:** `kfoco-website` (`v1.0.0`)
 - **Organization:** Khaled Alfagih Engineering Consultancy Company (**شركة خالد الفقيه للاستشارات الهندسية** — **KFO**)
-- **Purpose:** Serve as the primary bilingual digital presence, project portfolio, knowledge center, and lead-generation platform for KFO, an engineering consultancy firm with **29+ years of experience** in Riyadh, Saudi Arabia, specializing in healthcare facility planning, architectural & engineering design, renovation, and execution supervision.
+- **Purpose:** Serve as the primary bilingual digital presence, project portfolio, knowledge center, and lead-generation platform for KFO, an engineering consultancy firm with **22+ years of experience** in Riyadh, Saudi Arabia, specializing in healthcare facility planning, architectural & engineering design, renovation, and execution supervision.
 
 ### 2. What Problem It Solves
 The project modernizes KFO's legacy WordPress website into a high-performance, statically generated Next.js application:
@@ -56,7 +56,7 @@ The project modernizes KFO's legacy WordPress website into a high-performance, s
 
 ### 5. Current Implementation Status
 - **UI, Layout, Routing, i18n, SEO & Build Pipeline:** **100% Implemented.** All 13 App Router page/route templates, Edge middleware, SEO generators, custom binary icon/OG asset generator, and UI components are complete.
-- **Content & Photography:** **Partially Implemented (Structured & Flagged).** Core company stats (`29+` years, `50+` projects, `35+` clients, `2nd` Balady classification), 4 core services, 4 process steps, primary brand logo, hero slide 1, 30 WordPress client logo URLs, and the 2025 Company Profile PDF link are populated from the live site. Detailed project metadata, additional photography, scanned certificates, timeline milestone details, full street address, and Knowledge Center/Events full texts contain explicit `TODO:` placeholders awaiting final client assets.
+- **Content & Photography:** **Partially Implemented (Structured & Flagged).** Core company stats (`22+` years, `50+` projects, `35+` clients, `1st` Balady classification), 4 core services, 4 process steps, primary brand logo, hero slide 1, 30 WordPress client logo URLs, and the 2025 Company Profile PDF link are populated from the live site. Detailed project metadata, additional photography, scanned certificates, timeline milestone details, full street address, and Knowledge Center/Events full texts contain explicit `TODO:` placeholders awaiting final client assets.
 - **Contact Form Delivery:** **Partially Implemented.** Both the frontend form (`src/components/sections/shared/ContactForm.tsx`) and the backend route handler (`src/app/api/contact/route.ts`) are implemented and connected via `fetch('/api/contact')`, performing validation and server logging, but third-party transactional email/CRM delivery (Resend, Formspree, or webhook) awaits credentials.
 
 ---
@@ -107,7 +107,7 @@ The project modernizes KFO's legacy WordPress website into a high-performance, s
    - `src/app/globals.css` remaps `--font-display` and `--font-body` to `--font-plex-arabic` when `html[lang='ar']` is active, flips button hover sweeps (`origin-left` -> `origin-right`), and reverses marquee scroll directions.
 2. **Full-Viewport Architectural Hero (`src/components/sections/home/Hero.tsx`)**
    - 3-slide automatic crossfade slideshow (7-second interval) with slow Ken-Burns zoom (`animate-kenburns`).
-   - Line-by-line masked headline reveal, animated gold line-draw rule, floating `+29 Years of Experience` glassmorphism badge, interactive slide indicator bars, and animated scroll hint.
+   - Line-by-line masked headline reveal, animated gold line-draw rule, floating `+22 Years of Experience` glassmorphism badge, interactive slide indicator bars, and animated scroll hint.
 3. **Smart Sticky Header & Full-Screen Mobile Menu (`Header.tsx`, `MobileMenu.tsx`)**
    - Starts transparent with white text/logo over the dark home hero (`overHero`), transitioning to a blurred white surface (`bg-white/90 shadow-header backdrop-blur-md`) after scrolling past `40px`.
    - Automatically hides on scroll down past `120px` and reveals on scroll up.
@@ -351,7 +351,7 @@ kfoco-main/
     │   │   └── TopBar.tsx                        # Desktop utility bar component (currently unmounted in layout)
     │   ├── sections/
     │   │   ├── home/                             # Home page feature sections (also reused on inner pages)
-    │   │   │   ├── AboutIntro.tsx                # Two-column editorial intro with offset frame & +29 Years card
+    │   │   │   ├── AboutIntro.tsx                # Two-column editorial intro with offset frame & +22 Years card
     │   │   │   ├── CategoryTiles.tsx             # 8-sector bento grid with emphasized Healthcare tile
     │   │   │   ├── ClientsMarquee.tsx            # Dual-row counter-scrolling client logo marquee
     │   │   │   ├── CtaBanner.tsx                 # Full-bleed parallax-style call-to-action banner
@@ -367,7 +367,7 @@ kfoco-main/
     │   │       ├── ProcessSteps.tsx              # 4-step horizontal engineering methodology timeline
     │   │       ├── ProjectGallery.tsx            # Asymmetric project photo grid with Lightbox trigger
     │   │       ├── ProjectsGrid.tsx              # Animated filterable project portfolio grid
-    │   │       └── Timeline.tsx                  # 29-year vertical company milestone timeline
+    │   │       └── Timeline.tsx                  # 22-year vertical company milestone timeline
     │   └── ui/                                   # Atomic design-system primitives
     │       ├── ArrowLink.tsx                     # Uppercase editorial link with gold underline draw & RTL arrow nudge
     │       ├── Breadcrumb.tsx                    # Accessible breadcrumb navigation with RTL-mirrored chevrons
@@ -391,7 +391,7 @@ kfoco-main/
     │   ├── qualifications.ts                     # 8 certificate items mapped from assets.qualifications
     │   ├── services.ts                           # 4 core services + 4 process steps
     │   ├── site.ts                               # Company name, phone, email, WhatsApp builder, address, 5 social links
-    │   ├── stats.ts                              # 4 key company figures (2nd Balady, 35+ clients, 29+ years, 50+ projects)
+    │   ├── stats.ts                              # 4 key company figures (1st Balady, 35+ clients, 22+ years, 50+ projects)
     │   └── timeline.ts                           # 4 company milestones (1996, 2005, 2015, 2025)
     ├── i18n/                                     # next-intl configuration & navigation wrappers
     │   ├── navigation.ts                         # Localized Link, redirect, usePathname, useRouter, getPathname
@@ -651,7 +651,7 @@ erDiagram
 
     STAT {
         string id PK "'balady' | 'clients' | 'years' | 'projects'"
-        number value "2, 35, 29, 50"
+        number value "1, 35, 22, 50"
         BilingualText suffix "{ en, ar }"
         BilingualText label "{ en, ar }"
         boolean isOrdinal "true for '2nd'"

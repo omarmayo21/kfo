@@ -3,9 +3,9 @@
     "titleTemplate": "%s | KFO — Khaled Alfagih Engineering Consultancy",
     "home": {
       "title": "Khaled Alfagih Engineering Consultancy Company",
-      "description": "One of the most specialized engineering consultancy firms in healthcare planning and design in KSA. 29+ years in architecture & engineering design, execution supervision and project management."
+      "description": "One of the most specialized engineering consultancy firms in healthcare planning and design in KSA. 22+ years in architecture & engineering design, execution supervision and project management."
     },
-    "about": { "title": "About Us", "description": "29+ years of engineering consultancy in Saudi Arabia — healthcare planning and design, teamwork, client relationship and knowledge transfer." },
+    "about": { "title": "About Us", "description": "22+ years of engineering consultancy in Saudi Arabia — healthcare planning and design, teamwork, client relationship and knowledge transfer." },
     "services": { "title": "Services", "description": "Planning, expert engineering, renovation, design & supervision — engineering consultancy services by KFO." },
     "projects": { "title": "Projects", "description": "Selected projects by KFO across healthcare, education, residential, industrial, hospitality, offices, transportation and interior." },
     "project": { "title": "Project", "description": "Project details by Khaled Alfagih Engineering Consultancy Company." },
@@ -46,7 +46,7 @@
     "tagline": "Delivering High Quality, Effective, and Inspiring Built Space.",
     "downloadProfile": "Download Company Profile",
     "ourProjects": "Our Projects",
-    "yearsBadge": "+29 Years of Experience",
+    "yearsBadge": "+22 Years of Experience",
     "caption": "Inspired Designs for people",
     "scroll": "Scroll",
     "slideAlt": "KFO project — {name}"
@@ -54,9 +54,9 @@
   "about": {
     "label": "ABOUT US",
     "heading": "Delivering High Quality, Effective, and Inspiring Built Space.",
-    "body": "Khaled Alfagih Engineering Consultancy Company is one of the most specialized engineering consultancy firms in healthcare planning and design in KSA with more than 29 years of experience. KFO provides quality in the field of architecture and engineering design, execution supervision and project management. KFO focuses on teamwork, client relationship and knowledge transfer.",
+    "body": "Khaled Alfagih Engineering Consultancy Company is one of the most specialized engineering consultancy firms in healthcare planning and design in KSA with more than 22 years of experience. KFO provides quality in the field of architecture and engineering design, execution supervision and project management. KFO focuses on teamwork, client relationship and knowledge transfer.",
     "continueReading": "Continue reading",
-    "yearsCard": "+29 Years",
+    "yearsCard": "+22 Years",
     "yearsCardSub": "of experience",
     "imageAlt": "KFO engineering consultancy — architecture and healthcare design in Saudi Arabia"
   },
@@ -124,7 +124,7 @@
     "gridHeading": "Clients & Partners"
   },
   "footer": {
-    "about": "Khaled Alfagih Engineering Consultancy Company is one of the most specialized engineering consultancy firms in healthcare planning and design in KSA with more than 29 years of experience…",
+    "about": "Khaled Alfagih Engineering Consultancy Company is one of the most specialized engineering consultancy firms in healthcare planning and design in KSA with more than 22 years of experience…",
     "aboutCompany": "About Company",
     "getInTouch": "Get in Touch",
     "addressLabel": "Address",
@@ -151,7 +151,7 @@
     "about": {
       "storyLabel": "OUR STORY",
       "storyHeading": "A practice built on precision and trust",
-      "story1": "Khaled Alfagih Engineering Consultancy Company (KFO) is one of the most specialized engineering consultancy firms in healthcare planning and design in the Kingdom of Saudi Arabia, with more than 29 years of experience.",
+      "story1": "Khaled Alfagih Engineering Consultancy Company (KFO) is one of the most specialized engineering consultancy firms in healthcare planning and design in the Kingdom of Saudi Arabia, with more than 22 years of experience.",
       "story2": "TODO: expand the company story with the client's official narrative — founding, growth and landmark projects.",
       "visionLabel": "VISION & MISSION",
       "visionTitle": "Vision",
@@ -183,7 +183,7 @@
         }
       },
       "timelineLabel": "OUR JOURNEY",
-      "timelineHeading": "29 years, step by step",
+      "timelineHeading": "22 years, step by step",
       "profileCta": "Download the company profile for the full story, qualifications and selected projects.",
       "statsLabel": "IN NUMBERS"
     },
@@ -273,6 +273,6 @@
   },
   "jsonLd": {
     "organizationName": "Khaled Alfagih Engineering Consultancy Company",
-    "description": "Engineering consultancy specialized in healthcare planning and design in the Kingdom of Saudi Arabia with more than 29 years of experience."
+    "description": "Engineering consultancy specialized in healthcare planning and design in the Kingdom of Saudi Arabia with more than 22 years of experience."
   }
 }
