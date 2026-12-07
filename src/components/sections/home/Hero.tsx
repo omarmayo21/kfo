@@ -35,25 +35,38 @@ export function Hero() {
 
   return (
     <section className="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-ink pt-[var(--header-height)]">
-      {/* Slideshow */}
+      {/* Hero media — the old site's own video when it is in the CMS, otherwise the photo slideshow */}
       <div className="absolute inset-0" aria-hidden>
-        {slides.map((src, i) => (
-          <div
-            key={src}
-            className={`absolute inset-0 transition-opacity duration-[1800ms] ease-in-out ${
-              i === slide ? 'opacity-100' : 'opacity-0'
-            }`}
-          >
-            <Image
-              src={src}
-              alt={t('slideAlt', { name: String(i + 1) })}
-              fill
-              priority={i === 0}
-              sizes="100vw"
-              className={`object-cover ${!reduce ? 'animate-kenburns' : ''}`}
-            />
-          </div>
-        ))}
+        {assets.heroVideo ? (
+          <video
+            className="h-full w-full object-cover"
+            src={assets.heroVideo}
+            poster={slides[0]}
+            autoPlay={!reduce}
+            muted
+            loop
+            playsInline
+            preload="metadata"
+          />
+        ) : (
+          slides.map((src, i) => (
+            <div
+              key={src}
+              className={`absolute inset-0 transition-opacity duration-[1800ms] ease-in-out ${
+                i === slide ? 'opacity-100' : 'opacity-0'
+              }`}
+            >
+              <Image
+                src={src}
+                alt={t('slideAlt', { name: String(i + 1) })}
+                fill
+                priority={i === 0}
+                sizes="100vw"
+                className={`object-cover ${!reduce ? 'animate-kenburns' : ''}`}
+              />
+            </div>
+          ))
+        )}
         <div className="overlay-ink absolute inset-0" />
         <div className="bg-blueprint-light absolute inset-0" />
       </div>

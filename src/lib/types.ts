@@ -33,6 +33,8 @@ export interface Site {
 }
 export interface Assets {
   logo: string; companyProfilePdf: string;
+  /** Old-site hero video, hosted as a Sanity file asset. */
+  heroVideo?: string;
   hero: { slide1: string; slide2: string; slide3: string };
   about: { main: string }; cta: { background: string }; map: { placeholder: string };
   pageHeaders: Record<'about' | 'services' | 'projects' | 'clients' | 'knowledge' | 'events' | 'contact', string>;

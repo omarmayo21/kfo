@@ -85,6 +85,13 @@ export const siteSettings = defineType({
     img('logo', 'Logo (dark, for light backgrounds)'),
     defineField({ name: 'companyProfilePdf', title: 'Company profile PDF', type: 'file' }),
     defineField({
+      name: 'heroVideo',
+      title: 'Home hero video',
+      type: 'file',
+      options: { accept: 'video/mp4' },
+      description: 'Muted, looping video behind the home page headline. The first hero slide is used as its poster.'
+    }),
+    defineField({
       name: 'heroSlides',
       title: 'Home hero slides',
       type: 'array',

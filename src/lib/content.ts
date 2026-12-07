@@ -15,6 +15,7 @@ const QUERY = `{
     "socials": socials[]{id, label, href},
     "logo": ${img('logo')},
     "pdf": companyProfilePdf.asset->url,
+    "heroVideo": heroVideo.asset->url,
     "heroSlides": heroSlides[].asset->url,
     "about": ${img('aboutImage')}, "cta": ${img('ctaBackground')}, "map": ${img('mapImage')},
     "headers": pageHeaders{
@@ -92,7 +93,7 @@ export const getContent = cache(async (): Promise<Content> => {
       socials: (s.socials ?? []) as { id: SocialId; label: string; href: string }[]
     },
     assets: {
-      logo: s.logo, companyProfilePdf: s.pdf,
+      logo: s.logo, companyProfilePdf: s.pdf, heroVideo: s.heroVideo,
       hero: { slide1: s.heroSlides?.[0], slide2: s.heroSlides?.[1], slide3: s.heroSlides?.[2] },
       about: { main: s.about }, cta: { background: s.cta }, map: { placeholder: s.map },
       pageHeaders: s.headers

@@ -56,13 +56,15 @@ async function pool(items, n, fn) {
 // 1. upload all unique image URLs
 const urls = new Set();
 const pdf = d.assets.companyProfilePdf;
+const heroVideo = d.assets.heroVideo;
 (function walk(o) {
   if (Array.isArray(o)) o.forEach(walk);
   else if (o && typeof o === 'object') Object.values(o).forEach(walk);
-  else if (typeof o === 'string' && /^https:\/\/(kfoco\.com|images\.unsplash\.com)\//.test(o) && o !== pdf) urls.add(o);
+  else if (typeof o === 'string' && /^https:\/\/(kfoco\.com|images\.unsplash\.com)\//.test(o) && o !== pdf && o !== heroVideo) urls.add(o);
 })(d);
 await pool([...urls], 6, (u) => upload(u));
 await upload(pdf, 'file');
+if (heroVideo) await upload(heroVideo, 'file');
 console.log('assets uploaded:', Object.keys(cache).length);
 
 const ref = (u) => ({ _type: 'image', asset: { _type: 'reference', _ref: cache[FALLBACK[u] || u] } });
@@ -80,6 +82,7 @@ add({
   socials: d.site.socials.map((s, i) => ({ _key: 's' + i, ...s })),
   logo: ref(a.logo),
   companyProfilePdf: { _type: 'file', asset: { _type: 'reference', _ref: cache[pdf] } },
+  heroVideo: heroVideo ? { _type: 'file', asset: { _type: 'reference', _ref: cache[heroVideo] } } : undefined,
   heroSlides: refs([a.hero.slide1, a.hero.slide2, a.hero.slide3]),
   aboutImage: ref(a.about.main), ctaBackground: ref(a.cta.background), mapImage: ref(a.map.placeholder),
   pageHeaders: Object.fromEntries(Object.entries(a.pageHeaders).map(([k, v]) => [k, ref(v)]))
