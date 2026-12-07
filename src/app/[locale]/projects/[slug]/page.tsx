@@ -55,8 +55,10 @@ export default async function ProjectPage({
   const isRtl = locale === 'ar';
   const Arrow = isRtl ? ArrowLeft : ArrowRight;
 
+  const clientName = (locale === 'ar' ? project.client.ar : project.client.en) || '';
+  const clientLogo = project.clientLogo;
+
   const meta = [
-    { icon: User, label: t('meta.client'), value: locale === 'ar' ? project.client.ar : project.client.en },
     { icon: MapPin, label: t('meta.location'), value: locale === 'ar' ? project.location.ar : project.location.en },
     { icon: Ruler, label: t('meta.area'), value: locale === 'ar' ? project.area.ar : project.area.en },
     { icon: Calendar, label: t('meta.year'), value: locale === 'ar' ? project.year.ar : project.year.en },
@@ -103,6 +105,26 @@ export default async function ProjectPage({
                   {locale === 'ar' ? 'بيانات المشروع' : 'Project Details'}
                 </h2>
                 <dl className="mt-6 space-y-5">
+                  {clientName && (
+                    <div className="flex items-start gap-3.5 border-b border-ink/8 pb-4">
+                      <User className="mt-0.5 h-4 w-4 shrink-0 text-steel" aria-hidden />
+                      <div>
+                        <dt className="text-[11px] uppercase tracking-wider text-textc-muted">{t('meta.client')}</dt>
+                        <dd className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink">
+                          <TodoText value={clientName} />
+                          {clientLogo && (
+                            <Image
+                              src={clientLogo}
+                              alt=""
+                              width={140}
+                              height={48}
+                              className="logo-blend h-7 w-auto max-w-[7rem] object-contain object-left rtl:object-right"
+                            />
+                          )}
+                        </dd>
+                      </div>
+                    </div>
+                  )}
                   {meta.filter((m) => m.value).map((m) => (
                     <div key={m.label} className="flex items-start gap-3.5 border-b border-ink/8 pb-4 last:border-0 last:pb-0">
                       <m.icon className="mt-0.5 h-4 w-4 shrink-0 text-steel" aria-hidden />
