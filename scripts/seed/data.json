@@ -94,7 +94,7 @@
     {
       "slug": "interior",
       "title": {
-        "en": "Healthcare Interior",
+        "en": "Interior",
         "ar": "التصميم الداخلي للمنشآت الطبية"
       },
       "caption": {
@@ -107,7 +107,7 @@
     {
       "slug": "education",
       "title": {
-        "en": "Education",
+        "en": "Educational",
         "ar": "القطاع التعليمي"
       },
       "caption": {
@@ -159,7 +159,7 @@
     {
       "slug": "offices-building",
       "title": {
-        "en": "Office Buildings",
+        "en": "Offices Building",
         "ar": "الأبنية المكتبية"
       },
       "caption": {
