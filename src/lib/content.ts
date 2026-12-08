@@ -23,7 +23,7 @@ const QUERY = `{
       "clients": ${img('clients')}, "knowledge": ${img('knowledge')}, "events": ${img('events')}, "contact": ${img('contact')}
     }
   },
-  "categories": *[_type == "category"] | order(order asc){ "slug": slug.current, title, caption, "image": ${img('image')}, emphasis },
+  "categories": *[_type == "category"] | order(order asc){ "slug": slug.current, title, caption, tileTitle, "image": ${img('image')}, emphasis },
   "projects": *[_type == "project"] | order(order asc){
     "slug": slug.current, title, "category": category->slug.current, location, year, client, area, services, status,
     excerpt, body, "images": images[].asset->url, "clientLogo": clientLogo.asset->url, featured
@@ -98,7 +98,7 @@ export const getContent = cache(async (): Promise<Content> => {
       about: { main: s.about }, cta: { background: s.cta }, map: { placeholder: s.map },
       pageHeaders: s.headers
     },
-    categories: dedupeOrder(r.categories).map((c: any) => ({ ...c, title: L(c.title), caption: L(c.caption) })),
+    categories: dedupeOrder(r.categories).map((c: any) => ({ ...c, title: L(c.title), caption: L(c.caption), tileTitle: c.tileTitle ? L(c.tileTitle) : undefined })),
     projects: dedupeOrder(r.projects).map((p: any): Project => ({
       slug: p.slug, category: p.category, featured: !!p.featured, images: p.images ?? [],
       title: L(p.title), location: L(p.location), year: L(p.year), client: L(p.client), area: L(p.area),

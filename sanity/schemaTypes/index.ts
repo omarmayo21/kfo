@@ -120,6 +120,13 @@ export const category = defineType({
     slug,
     loc('title', 'Title'),
     loc('caption', 'Caption'),
+    defineField({
+      name: 'tileTitle',
+      title: 'Home tile title',
+      type: 'localizedString',
+      description:
+        'Optional. Shown on the home sector tiles only, where the old site prints a different label than the category name.'
+    }),
     img('image', 'Tile image'),
     defineField({ name: 'emphasis', title: 'Large tile', type: 'boolean' }),
     order

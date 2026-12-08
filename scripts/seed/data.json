@@ -103,7 +103,11 @@
         "ar": "العمارة الداخلية والتشطيبات"
       },
       "image": "https://kfoco.com/wp-content/uploads/2026/11/kfo-cat-6523.webp",
-      "emphasis": false
+      "emphasis": false,
+      "tileTitle": {
+        "en": "Healthcare Interior",
+        "ar": "التصميم الداخلي للمنشآت الطبية"
+      }
     },
     {
       "slug": "education",
@@ -168,7 +172,11 @@
         "ar": "المقار الرئيسية والمكاتب التجارية"
       },
       "image": "https://kfoco.com/wp-content/uploads/2026/11/kfo-cat-6513.webp",
-      "emphasis": false
+      "emphasis": false,
+      "tileTitle": {
+        "en": "Office Buildings",
+        "ar": "الأبنية المكتبية"
+      }
     },
     {
       "slug": "transportation",

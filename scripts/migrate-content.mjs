@@ -88,7 +88,7 @@ add({
   pageHeaders: Object.fromEntries(Object.entries(a.pageHeaders).map(([k, v]) => [k, ref(v)]))
 });
 d.categories.forEach((c, i) =>
-  add({ _id: `category-${c.slug}`, _type: 'category', slug: slugOf(c.slug), title: c.title, caption: c.caption, image: ref(c.image), emphasis: !!c.emphasis, order: i })
+  add({ _id: `category-${c.slug}`, _type: 'category', slug: slugOf(c.slug), title: c.title, caption: c.caption, tileTitle: c.tileTitle, image: ref(c.image), emphasis: !!c.emphasis, order: i })
 );
 d.projects.forEach((p, i) =>
   add({

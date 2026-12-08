@@ -37,7 +37,10 @@ export function CategoryTiles() {
         </div>
 
         <div className="mt-12 grid auto-rows-[minmax(210px,auto)] grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
-          {categories.map((cat, i) => (
+          {categories.map((cat, i) => {
+            const tile = cat.tileTitle ?? cat.title;
+            const label = locale === 'ar' ? tile.ar : tile.en;
+            return (
             <Reveal
               key={cat.slug}
               delay={i * 0.05}
@@ -46,11 +49,11 @@ export function CategoryTiles() {
               <Link
                 href={`/${cat.slug}` as never}
                 className="group relative block h-full min-h-[220px] overflow-hidden rounded-[3px] bg-ink"
-                aria-label={locale === 'ar' ? cat.title.ar : cat.title.en}
+                aria-label={label}
               >
                 <Image
                   src={cat.image}
-                  alt={t('imageAlt', { name: locale === 'ar' ? cat.title.ar : cat.title.en })}
+                  alt={t('imageAlt', { name: label })}
                   fill
                   sizes={
                     cat.emphasis
@@ -67,27 +70,23 @@ export function CategoryTiles() {
                       cat.emphasis ? 'text-2xl sm:text-3xl lg:text-[2.4rem]' : 'text-xl lg:text-[1.35rem]'
                     }`}
                   >
-                    {locale === 'ar' ? cat.title.ar : cat.title.en}
+                    {label}
                   </h3>
 
                   <div className="mt-2.5 h-px w-8 bg-gold transition-all duration-500 ease-out-expo group-hover:w-14" aria-hidden />
 
-                  <p
-                    className={`text-white/75 transition-colors duration-300 group-hover:text-white/95 ${
-                      cat.emphasis ? 'mt-3 max-w-sm text-sm leading-relaxed' : 'mt-2 text-xs leading-relaxed'
-                    }`}
-                  >
-                    {locale === 'ar' ? cat.caption.ar : cat.caption.en}
-                  </p>
-
-                  <span className="mt-3.5 inline-flex items-center gap-2 text-[11px] uppercase tracking-label text-steel-tint/85 transition-colors duration-300 group-hover:text-white">
+                  <span
+                    className={`inline-flex ${
+                      cat.emphasis ? 'mt-6' : 'mt-4'
+                    } items-center gap-2 text-[11px] uppercase tracking-label text-steel-tint/85 transition-colors duration-300 group-hover:text-white">
                     {t('viewProjects')}
                     <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" aria-hidden />
                   </span>
                 </div>
               </Link>
             </Reveal>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

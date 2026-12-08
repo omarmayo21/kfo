@@ -1,6 +1,10 @@
 export type L = { en: string; ar: string };
 
-export interface Category { slug: string; title: L; caption: L; image: string; emphasis?: boolean }
+export interface Category {
+  slug: string; title: L; caption: L; image: string; emphasis?: boolean;
+  /** Home-tile label where the old site prints one that differs from the category name. */
+  tileTitle?: L;
+}
 export interface Project {
   slug: string; title: L; category: string; location: L; year: L; client: L; area: L; services: L;
   status: L; excerpt: L; body: { en: string[]; ar: string[] }; images: string[]; featured: boolean;
