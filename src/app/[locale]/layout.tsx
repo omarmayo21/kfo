@@ -57,8 +57,7 @@ export async function generateMetadata({
       description: t('description'),
       path: '/'
     }),
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://kfoco.com'),
-    robots: { index: true, follow: true }
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://kfoco.com')
   };
 }
 

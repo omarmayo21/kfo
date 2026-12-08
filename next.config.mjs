@@ -2,6 +2,16 @@ import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
+/**
+ * Hosts that serve the review copy only (the sandbox). They are kept out of
+ * search results with an X-Robots-Tag header and a disallow-all robots.txt.
+ * Production hosts are not listed here and are unaffected.
+ */
+const REVIEW_HOSTS = (process.env.REVIEW_HOSTS ?? 'kfo-sand.vercel.app')
+  .split(',')
+  .map((h) => h.trim().toLowerCase())
+  .filter(Boolean);
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -20,6 +30,16 @@ const nextConfig = {
     ]
   },
   headers: async () => [
+    ...REVIEW_HOSTS.map((host) => ({
+      source: '/(.*)',
+      has: [{ type: 'host', value: host }],
+      headers: [
+        {
+          key: 'X-Robots-Tag',
+          value: 'noindex, nofollow, noarchive'
+        }
+      ]
+    })),
     {
       source: '/(.*)',
       headers: [
