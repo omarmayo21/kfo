@@ -78,7 +78,7 @@ export function CategoryTiles() {
                   <span
                     className={`inline-flex ${
                       cat.emphasis ? 'mt-6' : 'mt-4'
-                    } items-center gap-2 text-[11px] uppercase tracking-label text-steel-tint/85 transition-colors duration-300 group-hover:text-white">
+                    } items-center gap-2 text-[11px] uppercase tracking-label text-steel-tint/85 transition-colors duration-300 group-hover:text-white`}>
                     {t('viewProjects')}
                     <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" aria-hidden />
                   </span>
