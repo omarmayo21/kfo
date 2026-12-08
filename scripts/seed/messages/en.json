@@ -5,16 +5,46 @@
       "title": "Khaled Alfagih Engineering Consultancy Company",
       "description": "One of the most specialized engineering consultancy firms in healthcare planning and design in KSA. 22+ years in architecture & engineering design, execution supervision and project management."
     },
-    "about": { "title": "About Us", "description": "22+ years of engineering consultancy in Saudi Arabia — healthcare planning and design, teamwork, client relationship and knowledge transfer." },
-    "services": { "title": "Services", "description": "Planning, expert engineering, renovation, design & supervision — engineering consultancy services by KFO." },
-    "projects": { "title": "Projects", "description": "Selected projects by KFO across healthcare, education, residential, industrial, hospitality, offices, transportation and interior." },
-    "project": { "title": "Project", "description": "Project details by Khaled Alfagih Engineering Consultancy Company." },
-    "clients": { "title": "Our Clients", "description": "Government bodies, hospital owners, developers, investors and contractors who trust KFO." },
-    "knowledge": { "title": "Knowledge Center", "description": "Articles, guides and downloads from KFO — knowledge transfer in engineering consultancy." },
-    "events": { "title": "Events", "description": "Events, news and updates from Khaled Alfagih Engineering Consultancy Company." },
-    "event": { "title": "Event", "description": "Event details from KFO." },
-    "contact": { "title": "Contact Us", "description": "Get in touch with KFO in Riyadh — request a quote for your next project." },
-    "category": { "title": "Projects", "description": "Projects by category." }
+    "about": {
+      "title": "About Us",
+      "description": "22+ years of engineering consultancy in Saudi Arabia — healthcare planning and design, teamwork, client relationship and knowledge transfer."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Planning, expert engineering, renovation, design & supervision — engineering consultancy services by KFO."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Selected projects by KFO across healthcare, education, residential, industrial, hospitality, offices, transportation and interior."
+    },
+    "project": {
+      "title": "Project",
+      "description": "Project details by Khaled Alfagih Engineering Consultancy Company."
+    },
+    "clients": {
+      "title": "Our Clients",
+      "description": "Government bodies, hospital owners, developers, investors and contractors who trust KFO."
+    },
+    "knowledge": {
+      "title": "Knowledge Center",
+      "description": "Articles, guides and downloads from KFO — knowledge transfer in engineering consultancy."
+    },
+    "events": {
+      "title": "Events",
+      "description": "Events, news and updates from Khaled Alfagih Engineering Consultancy Company."
+    },
+    "event": {
+      "title": "Event",
+      "description": "Event details from KFO."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Get in touch with KFO in Riyadh — request a quote for your next project."
+    },
+    "category": {
+      "title": "Projects",
+      "description": "Projects by category."
+    }
   },
   "nav": {
     "home": "Home",
@@ -61,9 +91,9 @@
     "imageAlt": "KFO engineering consultancy — architecture and healthcare design in Saudi Arabia"
   },
   "categories": {
-    "label": "WHAT WE DO",
-    "heading": "Project Categories",
-    "text": "From healthcare — our core specialty — to education, residential and beyond, our portfolio covers the full built environment.",
+    "label": "Sectors",
+    "heading": "Our Projects",
+    "text": "Eight sectors where we deliver design, project management and supervision.",
     "viewProjects": "View projects",
     "imageAlt": "{name} projects by KFO"
   },
@@ -162,9 +192,18 @@
       "principlesHeading": "Our Design Principles",
       "principlesText": "Three principles that guide every healthcare facility we plan and design.",
       "principles": {
-        "humanity": { "title": "Humanity", "text": "Spaces shaped around patients, families and the people who care for them." },
-        "flexibility": { "title": "Flexibility", "text": "Layouts that adapt to growth and to changing clinical needs." },
-        "functionality": { "title": "Functionality", "text": "Efficient planning that supports clinical workflows every day." }
+        "humanity": {
+          "title": "Humanity",
+          "text": "Spaces shaped around patients, families and the people who care for them."
+        },
+        "flexibility": {
+          "title": "Flexibility",
+          "text": "Layouts that adapt to growth and to changing clinical needs."
+        },
+        "functionality": {
+          "title": "Functionality",
+          "text": "Efficient planning that supports clinical workflows every day."
+        }
       },
       "valuesLabel": "OUR VALUES",
       "valuesHeading": "What we stand for",
