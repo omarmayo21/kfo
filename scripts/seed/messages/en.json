@@ -146,10 +146,10 @@
     "openLightbox": "Open certificate {n} in lightbox"
   },
   "clients": {
-    "label": "OUR CLIENTS",
-    "title": "Our Clients, Our Partners",
-    "text": "Government bodies, hospital owners, developers, investors and contractors trust KFO to deliver.",
-    "button": "Our Clients",
+    "label": "Our Clients",
+    "title": "Our Clients … Our Partners",
+    "text": "Leading healthcare, education and real-estate organizations across the Kingdom trust KFO with their projects.",
+    "button": "View all clients",
     "logoAlt": "Client logo {n}",
     "gridHeading": "Clients & Partners"
   },
